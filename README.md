@@ -30,7 +30,9 @@ Constraints :
    Droped the 'employee' database if it exists and recreate it using the provided schema, ensuring that all tables are created with the appropriate constraints as instructed.
    using the syntax,drop database if exists employee;create database employee;
 2. Departments Table:
-   Ensure that the "department_id" uniquely identifies each department.
-  
+   Ensure that the "department_id" uniquely identifies each department.using syntax,create table  departments  department_id int primary key auto_increment,department_name varchar(50) not null);
+3. Set up constraints on the "department_name" to avoid duplicate and null entries using syntax,ALTER TABLE DepartmentsMODIFY department_name VARCHAR(50) NOT NULL,
+ADD CONSTRAINT uq_department_name UNIQUE (department_name);
+4. 
    
-
+ 
